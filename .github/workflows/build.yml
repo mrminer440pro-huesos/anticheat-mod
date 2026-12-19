@@ -13,8 +13,10 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v3
+      - name: Force Gradle 8.10 (Loom 1.7 не работает с Gradle 9)
+        run: gradle wrapper --gradle-version 8.10
       - name: Build
-        run: gradle build --no-daemon --stacktrace
+        run: ./gradlew build --no-daemon --stacktrace
       - uses: actions/upload-artifact@v4
         with:
           name: anticheat-mod
