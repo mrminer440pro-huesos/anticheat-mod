@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "anticheat",
+  "version": "${version}",
+  "name": "AI AntiCheat",
+  "description": "Client-side movement anomaly detector with GUI",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.anticheat.AntiCheatMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
